@@ -64,5 +64,176 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Plandalf is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://plandalf.com
+Plandalf helps sellers build checkout flows, run time-bound promotions, and automate work after purchase on their own site. It covers branded checkouts with order bumps, upsells and payment plans, deadline timers for subscribers, affiliate tracking, and post-purchase automations that send webhooks, emails or CRM updates. Payments run through the seller's own Stripe account; a REST API, React SDK and MCP server expose the same data to code and agents.
+
+**Areas:** Checkouts · Payments · Subscriptions · Promotions · Affiliates · Automations · Webhooks · Stripe
+
+## Plandalf on APIs.io
+
+Everything profiled for Plandalf is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/plandalf-com/](https://apis.io/providers/plandalf-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Plandalf Affiliate sales API](https://apis.io/apis/plandalf-com/plandalf-com-affiliate-sales-api/) — Report sales, refunds, credit notes and disputes from checkouts Plandalf does not render, so partners are paid commission on them.
+- [Plandalf Checkouts API](https://apis.io/apis/plandalf-com/plandalf-com-checkouts-api/) — Checkout sessions: list and read them, or start one on your server and hand the customer a link that resumes it.
+- [Plandalf Customers API](https://apis.io/apis/plandalf-com/plandalf-com-customers-api/) — Read a customer.
+- [Plandalf Discounts API](https://apis.io/apis/plandalf-com/plandalf-com-discounts-api/) — Push coupon codes from your own system so customers can redeem them at a Plandalf checkout.
+- [Plandalf Links API](https://apis.io/apis/plandalf-com/plandalf-com-links-api/) — Links between Plandalf prices and objects in your system, such as MemberPress memberships, with the drift between the two.
+- [Plandalf Offers API](https://apis.io/apis/plandalf-com/plandalf-com-offers-api/) — The organization's offers (checkouts), for picking which one sells a price.
+- [Plandalf Organization API](https://apis.io/apis/plandalf-com/plandalf-com-organization-api/) — The organization an API key belongs to.
+- [Plandalf Prices API](https://apis.io/apis/plandalf-com/plandalf-com-prices-api/) — Search the catalog's prices and push prices from your own system.
+- [Plandalf Products API](https://apis.io/apis/plandalf-com/plandalf-com-products-api/) — Push products from your own system into the Plandalf catalog.
+- [Plandalf Site connection API](https://apis.io/apis/plandalf-com/plandalf-com-site-connection-api/) — For a site connected with OAuth (the WordPress plugin): read the connection, sign customer identities and disconnect.
+- [Plandalf Subscriptions API](https://apis.io/apis/plandalf-com/plandalf-com-subscriptions-api/) — Read and cancel subscriptions that Plandalf checkouts created.
+- [Plandalf Webhook endpoints API](https://apis.io/apis/plandalf-com/plandalf-com-webhook-endpoints-api/) — Register the URLs Plandalf sends signed events to.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Plandalf Agentic Access](https://apis.io/agentic-access/plandalf-com/plandalf-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AffiliateStoreDisputeRequest](https://apis.io/schemas/plandalf-com/plandalf-com-affiliate-store-dispute-request/)
+- [AffiliateStoreSaleRequest](https://apis.io/schemas/plandalf-com/plandalf-com-affiliate-store-sale-request/)
+- [CheckoutSession](https://apis.io/schemas/plandalf-com/plandalf-com-checkout-session/)
+- [CustomerApiResponse](https://apis.io/schemas/plandalf-com/plandalf-com-customer-api-response/)
+- [RefreshCatalogLinksRequest](https://apis.io/schemas/plandalf-com/plandalf-com-refresh-catalog-links-request/)
+- [StoreCatalogLinkRequest](https://apis.io/schemas/plandalf-com/plandalf-com-store-catalog-link-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Plandalf Com Context](https://apis.io/jsonld/plandalf-com/plandalf-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Plandalf Agent Surfaces Overlay](https://apis.io/overlays/plandalf-com/plandalf-com-agent-surfaces-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Plandalf API Rules](https://apis.io/rules/plandalf-com/plandalf-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Plandalf Authentication](https://apis.io/security/plandalf-com/plandalf-com-authentication/)
+- [Plandalf Domain Security](https://apis.io/security/plandalf-com/plandalf-com-domain-security/)
+- [Plandalf Trust Center](https://apis.io/security/plandalf-com/plandalf-com-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Plandalf Scopes](https://apis.io/scopes/plandalf-com/plandalf-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Plandalf Plans Pricing](https://apis.io/plans/plandalf-com/plandalf-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Plandalf Rate Limits](https://apis.io/rate-limits/plandalf-com/plandalf-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://plandalf.com)
+- [Documentation](https://plandalf.com/docs)
+- [Getting started](https://plandalf.com/docs/get-started/quick-start)
+- [API reference](https://plandalf.com/docs/api/checkouts)
+- [Pricing](https://plandalf.com/pricing)
+- [Sign up](https://plandalf.com/signup)
+- [Changelog](https://plandalf.com/changelog)
+- [Blog](https://plandalf.com/blog)
+- [Security](https://plandalf.com/security)
+- [Compliance](https://plandalf.com/security)
+- [Terms of service](https://plandalf.com/terms-of-service)
+- [Privacy policy](https://plandalf.com/privacy-policy)
+- [GitHub](https://github.com/plandalf)
+
+## API Evangelist rating
+
+**Kin Score 68.1** — exemplar · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 59.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 71.4 |
+| Access clarity | 71.9 |
+
+**Agent readiness 63.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 34.9** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/plandalf-com/](https://apis.io/providers/plandalf-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Plandalf: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/plandalf-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
